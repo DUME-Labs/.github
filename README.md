@@ -1,12 +1,12 @@
 <div align="center">
 
-<a href="https://dummie-labs.github.io/.github/"><img src="brand/dume-labs-banner.png" alt="DUM-E Labs — Neuromorphic silicon & brain-native AI" width="100%" /></a>
+<a href="https://dume-labs.github.io/.github/"><img src="brand/dume-labs-banner.png" alt="DUM-E Labs — Neuromorphic silicon & brain-native AI" width="100%" /></a>
 
 # DUM-E Labs · website & brand
 
 **Memory that thinks.** Neuromorphic silicon (**MNEMOS**) and brain-native AI (**SOMA**).
 
-[**Live site**](https://dummie-labs.github.io/.github/) · [Org profile](https://github.com/Dummie-Labs) · [Founder on LinkedIn](https://www.linkedin.com/in/rishikeshvarma-kucharlapati/)
+[**Live site**](https://dume-labs.github.io/.github/) · [Org profile](https://github.com/DUME-Labs) · [Founder on LinkedIn](https://www.linkedin.com/in/rishikeshvarma-kucharlapati/)
 
 </div>
 
@@ -14,8 +14,8 @@
 
 This repository is the DUM-E Labs organization's `.github` repo. It holds three things:
 
-1. **The organization profile**: [`profile/README.md`](profile/README.md), shown on [github.com/Dummie-Labs](https://github.com/Dummie-Labs).
-2. **The company website**, served by GitHub Pages from `main` at **https://dummie-labs.github.io/.github/**.
+1. **The organization profile**: [`profile/README.md`](profile/README.md), shown on [github.com/DUME-Labs](https://github.com/DUME-Labs).
+2. **The company website**, served by GitHub Pages from `main` at **https://dume-labs.github.io/.github/**.
 3. **The brand kit**: logos, mark, banner and favicon in [`brand/`](brand/).
 
 ## Website
