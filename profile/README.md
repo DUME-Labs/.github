@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://dummie-labs.github.io/.github/"><img src="https://raw.githubusercontent.com/Dummie-Labs/.github/main/brand/dume-labs-banner.png" alt="DUM-E Labs — Neuromorphic silicon & brain-native AI" width="100%" /></a>
+<a href="https://dume-labs.github.io/.github/"><img src="https://raw.githubusercontent.com/DUME-Labs/.github/main/brand/dume-labs-banner.png" alt="DUM-E Labs — Neuromorphic silicon & brain-native AI" width="100%" /></a>
 
 <br/>
 
@@ -10,8 +10,8 @@
 
 <br/>
 
-<a href="https://dummie-labs.github.io/.github/"><img src="https://img.shields.io/badge/Website-dummie--labs.github.io-ECE8E1?style=for-the-badge&labelColor=000000" alt="Website"/></a>
-<a href="https://github.com/Dummie-Labs"><img src="https://img.shields.io/badge/GitHub-Dummie--Labs-ECE8E1?style=for-the-badge&logo=github&logoColor=ECE8E1&labelColor=000000" alt="GitHub organization"/></a>
+<a href="https://dume-labs.github.io/.github/"><img src="https://img.shields.io/badge/Website-dume--labs.github.io-ECE8E1?style=for-the-badge&labelColor=000000" alt="Website"/></a>
+<a href="https://github.com/DUME-Labs"><img src="https://img.shields.io/badge/GitHub-DUME--Labs-ECE8E1?style=for-the-badge&logo=github&logoColor=ECE8E1&labelColor=000000" alt="GitHub organization"/></a>
 <a href="https://www.linkedin.com/in/rishikeshvarma-kucharlapati/"><img src="https://img.shields.io/badge/Founder-LinkedIn-ECE8E1?style=for-the-badge&logo=linkedin&logoColor=ECE8E1&labelColor=000000" alt="Founder on LinkedIn"/></a>
 
 <br/>
@@ -200,10 +200,10 @@ DUM-E Labs is an independent research lab working at the boundary of **neuroscie
 
 <div align="center">
 
-<a href="https://dummie-labs.github.io/.github/"><img src="https://raw.githubusercontent.com/Dummie-Labs/.github/main/brand/dume-labs-mark.png" alt="DUM-E Labs mark" width="72" /></a>
+<a href="https://dume-labs.github.io/.github/"><img src="https://raw.githubusercontent.com/DUME-Labs/.github/main/brand/dume-labs-mark.png" alt="DUM-E Labs mark" width="72" /></a>
 
 <sub><b>DUM-E LABS</b> · Neuromorphic silicon & brain-native AI</sub><br/>
-<sub><a href="https://dummie-labs.github.io/.github/">Website</a> · <a href="https://github.com/Dummie-Labs">GitHub</a> · <a href="https://www.linkedin.com/in/rishikeshvarma-kucharlapati/">LinkedIn</a></sub><br/>
+<sub><a href="https://dume-labs.github.io/.github/">Website</a> · <a href="https://github.com/DUME-Labs">GitHub</a> · <a href="https://www.linkedin.com/in/rishikeshvarma-kucharlapati/">LinkedIn</a></sub><br/>
 <sub>MNEMOS and SOMA specifications are research targets, not shipping products.</sub>
 
 </div>
